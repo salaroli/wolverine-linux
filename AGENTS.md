@@ -34,4 +34,4 @@ conhecido.** Antes de afirmar estado, confira o `git log` e a seção "Status" d
 Tudo que já foi aprendido está no [`CONTEXT.md`](CONTEXT.md): não re-derive, em especial (a) "Decisões técnicas que custaram investigação"
 (nusb sem API isócrona, `pipewire-rs` 0.10 e não 0.8 contra o PipeWire 1.6.6, mapa do gamepad no layout do `xpad`), e (b) "CAUSA RAIZ:
 ring ilimitado" e a regressão do mic cortado (ouça `pw_buffer.requested`). Estado, decisão ou armadilha novos entram no `CONTEXT.md` ou no
-`README.md` **na mesma branch e PR da mudança**, sem credenciais, separando medido de suposto. Memória externa do Claude não é o lugar.
+`README.md` **na mesma branch e PR da mudança**, sem credenciais, separando medido de suposto.
